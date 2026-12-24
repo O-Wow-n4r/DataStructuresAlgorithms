@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="assets/owow-banner.png" alt="O(Wow): DSA, AI and Python, animated." width="100%">
-</p>
 
 # O(Wow)
 
