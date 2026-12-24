@@ -8,7 +8,7 @@
 
 This is the companion repo for the O(Wow) YouTube channel (say it "Big O of Wow"). The videos show how the logic moves. The code here lets you run it, change it and break it yourself.
 
-[Watch on YouTube](https://www.youtube.com/@YOUR_HANDLE)
+[Watch on YouTube](https://www.youtube.com/@O-Wow-n4r)
 
 ## What's covered
 
@@ -35,16 +35,16 @@ Each video gets its own folder inside its topic, such as `dsa/binary-search/`.
 
 | # | Topic | Video | Code |
 | --- | --- | --- | --- |
-| 1 | DSA | [Video title](https://youtu.be/VIDEO_ID) | [Code](dsa/example-topic/) |
+| 1 | DSA | [Video title](https://youtu.be/b7OVB-PQT7o) | [Code](https://github.com/O-Wow-n4r/DataStructuresAlgorithms/blob/main/dp.py) |
 
 ## Run the code
 
 You need [Python 3](https://www.python.org/downloads/) and Git.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
-python dsa/example-topic/main.py
+git clone https://github.com/O-Wow-n4r/DataStructuresAlgorithms.git
+cd DataStructuresAlgorithms
+python <filename>.py
 ```
 
 On macOS or Linux, use `python3` if `python` isn't found. If a folder has a `requirements.txt`, install it first with `pip install -r path/to/requirements.txt`.
